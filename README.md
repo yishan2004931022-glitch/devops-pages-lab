@@ -11,16 +11,16 @@ reading.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/36#issuecomment-7404637601)
-2. 📥 Opened PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36)
-3. 🔎 Created PR #25 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/25#pullrequestreview-6107969421)
-4. 🔎 Created PR #24 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/24#pullrequestreview-6107963224)
-5. 📝 Committed to devA/role-tests in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/34ad1fb16ce894a8a3d7c3b29869884e763609da)
-6. 📝 Committed to main in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/8c0896269597938c29c760a273393b9851244d5a)
-7. 🗣 Commented on a review of PR #23 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/23#pullrequestreviewcomment-4697297046)
-8. 🗣 Commented on a review of PR #23 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/23#pullrequestreviewcomment-4697300891)
-9. 🗣 Commented on PR #25 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/25#issuecomment-7168089111)
-10. 🗣 Commented on PR #24 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/24#issuecomment-7168080697)
+1. 🔀 Merged PR #43 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/43)
+2. 📥 Opened PR #43 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/43)
+3. 🔀 Merged PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36)
+4. ❌ Closed issue #30 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/30)
+5. 🔎 Created PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35#pullrequestreview-6209551938)
+6. 🔎 Created PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35#pullrequestreview-6209167206)
+7. 🔎 Created PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreview-6209090287)
+8. 🗣 Commented on a review of PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreviewcomment-4815604964)
+9. 🔎 Created PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreview-6209088983)
+10. 🗣 Commented on a review of PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreviewcomment-4815604101)
 <!--END_SECTION:activity-->
 
 ## Release safety
