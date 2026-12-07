@@ -11,16 +11,16 @@ reading.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 📝 Committed to Selina in [yishan2004931022-glitch/NTUST_QuestionnaireOptimizationSystem_project](https://github.com/yishan2004931022-glitch/NTUST_QuestionnaireOptimizationSystem_project/commit/f60803eb3370f232d999514545b762bf8c50ec21)
-2. 🔀 Merged PR #43 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/43)
-3. 📥 Opened PR #43 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/43)
-4. 🔀 Merged PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36)
-5. ❌ Closed issue #30 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/30)
-6. 🔎 Created PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35#pullrequestreview-6209551938)
-7. 🔎 Created PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35#pullrequestreview-6209167206)
-8. 🔎 Created PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreview-6209090287)
-9. 🗣 Commented on a review of PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreviewcomment-4815604964)
-10. 🔎 Created PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreview-6209088983)
+1. 📝 Committed to main in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/275dfd664589a2c9e7a2f5836289f4ba9b1b2895)
+2. 📝 Committed to main in [yishan2004931022-glitch/NTUST_QuestionnaireOptimizationSystem_project](https://github.com/yishan2004931022-glitch/NTUST_QuestionnaireOptimizationSystem_project/commit/f60803eb3370f232d999514545b762bf8c50ec21)
+3. 📝 Committed to Selina in [yishan2004931022-glitch/NTUST_QuestionnaireOptimizationSystem_project](https://github.com/yishan2004931022-glitch/NTUST_QuestionnaireOptimizationSystem_project/commit/f60803eb3370f232d999514545b762bf8c50ec21)
+4. 🔀 Merged PR #43 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/43)
+5. 📥 Opened PR #43 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/43)
+6. 🔀 Merged PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36)
+7. ❌ Closed issue #30 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/issues/30)
+8. 🔎 Created PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35#pullrequestreview-6209551938)
+9. 🔎 Created PR #35 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/35#pullrequestreview-6209167206)
+10. 🔎 Created PR #36 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/36#pullrequestreview-6209090287)
 <!--END_SECTION:activity-->
 
 ## Release safety
