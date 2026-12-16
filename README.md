@@ -11,16 +11,16 @@ reading.
 
 ## Recent activity
 <!--START_SECTION:activity-->
-1. 📝 Committed to claude/init-db-check in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/322cba1951def28dea978c6aef8669bc948898c5)
-2. 🎉 Created a new branch devA/db-more in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/devA/db-more)
-3. 🎉 Created a new branch devA/db-sync in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/devA/db-sync)
-4. 🔀 Merged PR #100 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/100)
-5. 📥 Opened PR #100 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/100)
-6. 🔀 Merged PR #99 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/99)
-7. 📥 Opened PR #99 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/99)
-8. 🔀 Merged PR #98 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/98)
-9. 📥 Opened PR #98 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/98)
-10. 🔀 Merged PR #96 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/96)
+1. 🎉 Created a new branch devA/mysql in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/devA/mysql)
+2. 📝 Committed to claude/init-db-check in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/commit/322cba1951def28dea978c6aef8669bc948898c5)
+3. 🎉 Created a new branch devA/db-more in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/devA/db-more)
+4. 🎉 Created a new branch devA/db-sync in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/tree/devA/db-sync)
+5. 🔀 Merged PR #100 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/100)
+6. 📥 Opened PR #100 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/100)
+7. 🔀 Merged PR #99 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/99)
+8. 📥 Opened PR #99 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/99)
+9. 🔀 Merged PR #98 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/98)
+10. 📥 Opened PR #98 in [CourseBuddy-AI/CourseBuddy](https://github.com/CourseBuddy-AI/CourseBuddy/pull/98)
 <!--END_SECTION:activity-->
 
 ## Release safety
